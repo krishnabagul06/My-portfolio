@@ -20,6 +20,9 @@ const Navbar = ({ isDarkMode, toggleTheme }) => {
     { name: 'Skills', href: '#skills' },
     { name: 'Projects', href: '#projects' },
     { name: 'Experience', href: '#experience' },
+    { name: 'Hackathons', href: '#hackathons' },
+    { name: 'Credentials', href: '#credentials' },
+    { name: 'Achievements', href: '#achievements' },
     { name: 'Contact', href: '#contact' },
   ];
 

@@ -4,8 +4,11 @@ import Hero from './components/Hero';
 import About from './components/About';
 import Skills from './components/Skills';
 import Projects from './components/Projects';
-import Experience from './components/Experience';
-import Certifications from './components/Certifications';
+import ExperienceHub from './components/ExperienceHub';
+import Hackathons from './components/Hackathons';
+import CredentialsHub from './components/CredentialsHub';
+import Achievements from './components/Achievements';
+import StatsShowcase from './components/StatsShowcase';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import './index.css';
@@ -30,8 +33,11 @@ function App() {
         <About />
         <Skills />
         <Projects />
-        <Experience />
-        <Certifications />
+        <ExperienceHub />
+        <Hackathons />
+        <CredentialsHub />
+        <Achievements />
+        <StatsShowcase />
         <Contact />
       </main>
       <Footer />
