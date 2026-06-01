@@ -2,7 +2,6 @@ import { motion } from 'framer-motion';
 import { ExternalLink } from 'lucide-react';
 import { FaGithub as Github } from 'react-icons/fa';
 import bloodbridgeImg from '../assets/bloodbridge.png';
-import vegetablecartImg from '../assets/vegetablecart.png';
 import facephotoImg from '../assets/facephoto.png';
 
 const Projects = () => {
@@ -14,14 +13,6 @@ const Projects = () => {
       github: '#',
       live: '#',
       image: bloodbridgeImg
-    },
-    {
-      title: 'Vegetable Cart Tracking App',
-      description: 'A mobile application to track local vegetable carts in real-time, helping users find fresh produce and vendors to expand their reach.',
-      tech: ['React Native', 'Firebase', 'Google Maps API'],
-      github: '#',
-      live: '#',
-      image: vegetablecartImg
     },
     {
       title: 'Face Photo Finder System',
